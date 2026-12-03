@@ -1,0 +1,10 @@
+.git
+.gitignore
+.Rproj.user
+.Rhistory
+.RData
+*.rds
+www/
+renv/
+*.md
+deployer.sh
